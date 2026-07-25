@@ -1,0 +1,6 @@
+{
+  "name": "ប្រព័ន្ធគ្រប់គ្រងក្លឹបបាល់ទាត់ (FC Manager Dashboard)",
+  "description": "ប្រព័ន្ធគ្រប់គ្រងកីឡាករ យុទ្ធសាស្ត្រការប្រកួត ស្ថិតិប្រចាំសប្តាហ៍ និងការកំណត់ក្លឹបបាល់ទាត់",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
